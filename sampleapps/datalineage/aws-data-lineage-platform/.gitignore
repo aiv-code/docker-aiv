@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+backend/build/
+*.zip
+.env.local
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
